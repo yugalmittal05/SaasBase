@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/template/">
+    <Project Path="template/SaasBase.Template.Web/SaasBase.Template.Web.csproj" />
+  </Folder>
+  <Project Path="SaasBase.Admin/SaasBase.Admin.csproj" />
+  <Project Path="SaasBase.Core/SaasBase.Core.csproj" />
+  <Project Path="SaasBase.Email/SaasBase.Email.csproj" />
+  <Project Path="SaasBase.Identity/SaasBase.Identity.csproj" />
+  <Project Path="SaasBase.Notifications/SaasBase.Notifications.csproj" />
+  <Project Path="SaasBase.Tenancy/SaasBase.Tenancy.csproj" />
+</Solution>

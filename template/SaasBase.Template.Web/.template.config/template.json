@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Yugal Mittal",
+  "identity": "SaasBase.Template",
+  "name": "SaasBase Starter Kit",
+  "shortName": "saasbase",
+  "sourceName": "SaasBase.Template.Web",
+  "preferNameDirectory": true
+}
